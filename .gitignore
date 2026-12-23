@@ -1,0 +1,139 @@
+# Operating systems
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+Desktop.ini
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-*
+*.code-workspace
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+*.egg
+MANIFEST
+
+# Virtual environments
+.env
+.venv/
+env/
+venv/
+ENV/
+
+# Environment and secret files
+*.env
+*.env.*
+!.env.example
+*.pem
+*.key
+secrets*.yml
+secrets*.yaml
+
+# Testing and coverage
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+hypothesis/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Logs and runtime files
+*.log
+*.out
+logs/
+log/
+.tmp/
+tmp/
+*.pid
+*.seed
+*.pid.lock
+
+# Databases and local data stores
+*.sqlite
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+*.mdb
+*.accdb
+
+# Data files
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.orc
+*.avro
+*.xlsx
+*.xls
+
+# ETL and pipeline caches
+.cache/
+.scache/
+data/tmp/
+data/cache/
+
+# Apache and data tools
+metastore_db/
+derby.log
+spark-warehouse/
+warehouse/
+
+# Docker
+.dockerignore
+
+docker-compose.override.yml
+
+# Node.js tooling
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Archives and package files
+*.7z
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.dmg
+*.iso
+*.pkg
+
+# Local configuration overrides
+*.local
+*.local.*
