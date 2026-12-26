@@ -1,0 +1,4 @@
+Synthetic Australian university sample data. 20 departments, 800 instructors, 15000 students, 600 courses, 2400 classes, 60000 enrolments. Extract all files to one folder and run psql -d YOUR_DB -f load.sql from that folder against your EXISTING EMPTY schema. The CSVs use grade codes HD/D/C/P/F; change grade values if your schema has different constraints. The schema screenshot spells student date as enrolment_date and enrolments table as enrollments with enrollment_date. If your actual column names differ, adjust load.sql. Instructor count is 800 academic staff, not non-teaching staff. IDs supplied explicitly: reset sequences if needed. All records fictional.
+
+CLEAN VERSION: validated 600 unique course codes and 600 unique course names, all primary/foreign keys, unique student-class enrolments and class capacities.
+Use with EMPTY target tables. For repeat imports, clear existing records safely first.
